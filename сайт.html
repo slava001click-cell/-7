@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>Mercedes-Benz</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("фон.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        header {
+            width: 100%;
+            min-height: 200px;
+            height: auto;
+        }
+        .careta {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+        .class {
+            margin-top: 3px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        button {
+            background-color: rgb(237, 171, 83);
+            color: white;
+            width: 370px;
+            padding: 10px;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+            cursor: pointer;
+        }
+        button:hover {
+            transform: scale(1.03);
+            background-color: rgb(247, 190, 114);
+        }
+        .vid {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .car-block {
+            display: flex;
+            flex-direction: column; /* текст сверху, картинка снизу */
+            align-items: center;
+            gap: 10px;
+        }
+        .name {
+            padding: 10px 20px;
+            border: 2px solid white;
+            border-radius: 30px;
+            backdrop-filter: blur(30px);
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        .car {
+            width: 300px;
+            border-radius: 30px;
+            max-width: 100%;
+            height: auto;
+        }
+        .spam {
+            margin-top: 40px;
+            width: 100%;
+            min-height: 200px;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, rgb(43, 42, 38), rgb(201, 200, 193), rgb(224, 172, 54));
+            font-size: 80px;
+            flex-wrap: wrap;
+            text-align: center;
+            padding: 20px;
+        }
+        .photo {
+            width: 200px;
+            height: auto;
+            max-width: 100%;
+        }
+        main {
+            width: 100%;
+            min-height: 500px;
+            height: auto;
+            padding-bottom: 40px;
+        }
+        .gmail {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: nowrap;
+            gap: 40px;
+        }
+        .pochta {
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 30px;
+            margin: 20px;
+            transition: transform 0.3s ease;
+            max-width: 100%;
+            height: auto;
+        }
+        .pochta:hover {
+            transform: scale(1.03);
+        }
+        .info {
+            color: white;
+            backdrop-filter: blur(7px);
+            border: 1px solid white;
+            margin: 20px;
+            padding: 25px;
+            font-size: 25px;
+            border-radius: 25px;
+            max-width: 600px;
+            flex: 1;
+        }
+        footer {
+            width: 100%;
+            min-height: 200px;
+            height: auto;
+            background: linear-gradient(to right, rgb(43, 42, 38), rgb(201, 200, 193), rgb(224, 172, 54));
+            display: flex;
+            justify-content: center;
+            gap: 300px;
+            align-items: center;
+            color: white;
+            flex-wrap: wrap;
+            text-align: center;
+            padding: 20px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            font-size: 26px;
+            display: block;
+        }
+        .end2 {
+            font-size: 24px;
+        }
+        @media (max-width: 768px) {
+            .gmail {
+                flex-direction: column;
+                align-items: center;
+            }
+            .pochta {
+                width: 90%;
+            }
+            .info {
+                max-width: 90%;
+                font-size: 18px;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="фавикон.png">
+    <meta name="description" content="Виды обвесов на популярную немецкую марку Mercedes-Benz. Причины купить Mercedes-Benz.">
+    <meta name="keywords" content="Mercedes-Benz, AMG, Brabus, Mansory">
+</head>
+<body>
+
+    <header>
+        <img src="qwerty.jpg" class="careta" alt="qwerty">
+    </header>
+    <div class="class">
+        <button>C-class</button>
+        <button>E-class</button>
+        <button>G-class</button>
+        <button>S-class</button>
+    </div>
+    <section class="vid">
+        <div class="car-block">
+            <p class="name">MANSORY</p>
+            <img src="mansory.jpg" class="car" alt="mansory">
+        </div>
+        <div class="car-block">
+            <p class="name">BRABUS</p>
+            <img src="brabus.PNG" class="car" alt="brabus">
+        </div>
+        <div class="car-block">
+            <p class="name">AMG</p>
+            <img src="amg.JPG" class="car" alt="amg">
+        </div>
+    </section>
+    <div class="spam">
+        <img src="лого.PNG" class="photo" alt="лого">
+        <p>Mercedes-Benz</p>
+    </div>
+    <main>
+        <div class="gmail">
+            <a href="https://mail.google.com/mail/u/1/#inbox" target="_blank">
+                <img src="gmail.WEBP" class="pochta" alt="gmail">
+            </a>
+            <div class="info">
+                <h3>Почему вы должны купить Mercedes-Benz:</h3>
+                <ul>
+                    <li>Mercedes — символ успеха и высокого социального положения.</li>
+                    <li>S-Class, G-Class и AMG-модели ценятся за элитарность.</li>
+                    <li>Эргономичные сиденья, премиальные материалы, отличная шумоизоляция.</li>
+                    <li>AMG-версии — настоящие спорткары в кузове седана или внедорожника.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="end1">
+           <p><a href="https://www.instagram.com/?hl=ru" target="_blank">Instagram</a></p>
+           <p><a href="https://web.telegram.org/a/" target="_blank">Telegram</a></p>
+        </div>
+        <div class="end2">
+            <p>Лабораторная работа №7</p>
+            <p>Выполнил Александров Вячеслав Михайлович</p>
+        </div>
+    </footer>
+</body>
+</html>
